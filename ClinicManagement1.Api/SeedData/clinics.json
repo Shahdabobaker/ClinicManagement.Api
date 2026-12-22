@@ -1,0 +1,20 @@
+﻿[
+  {
+    "name": "Smile Dental Center",
+    "specialty": "Dentistry",
+    "location": "Building A, Floor 1",
+    "phone": "0223456701"
+  },
+  {
+    "name": "Little Stars Clinic",
+    "specialty": "Pediatrics",
+    "location": "Building A, Floor 2",
+    "phone": "0223456702"
+  },
+  {
+    "name": "HeartCare Clinic",
+    "specialty": "Cardiology",
+    "location": "Building B, Floor 1",
+    "phone": "0223456703"
+  }
+]

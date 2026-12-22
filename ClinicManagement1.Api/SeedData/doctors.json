@@ -1,0 +1,26 @@
+﻿[
+  {
+    "fullName": "Karim Fathy",
+    "email": "karim.fathy@medicore.com",
+    "phone": "01001112222",
+    "title": "Consultant",
+    "yearsOfExperience": 19,
+    "clinicId": 1
+  },
+  {
+    "fullName": "Hana Samir",
+    "email": "hana.samir@medicore.com",
+    "phone": "01002223333",
+    "title": "Resident",
+    "yearsOfExperience": 2,
+    "clinicId": 2
+  },
+  {
+    "fullName": "Salma Youssef",
+    "email": "salma.youssef@medicore.com",
+    "phone": "01003334444",
+    "title": "Specialist",
+    "yearsOfExperience": 11,
+    "clinicId": 3
+  }
+]
